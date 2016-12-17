@@ -1,1 +1,1 @@
-Welcome to the sxc wiki!
+sxc is an S-Expression based language transpiler that is similar in syntax and scemantics to the C language that compiles to C code.
