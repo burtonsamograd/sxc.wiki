@@ -44,3 +44,5 @@ And then the contents of main.lisp would be:
 ```
 
 That is how to build an executable image with SBCL.
+
+Discussion: https://www.reddit.com/r/lisp/comments/5jbsle/how_to_build_an_executable_with_sbcl/
