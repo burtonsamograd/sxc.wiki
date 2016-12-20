@@ -25,12 +25,14 @@ If we go from left to right in the options, we'll see the following commands:
 
 This depends on a function 'main' defined in your lisp source file.
 
-A generalization of this would be:
+A generalization of this would be for the make file to compile main.lisp:
 
 ```make
 a.out: main.lisp
 	sbcl --no-userinit --load main.lisp --eval "(sb-ext:save-lisp-and-die \"sxc\" :toplevel 'main:main :executable t)"
 ```
+
+And then the contents of main.lisp would be:
 
 ```cl
 (defpackage :main
@@ -40,3 +42,5 @@ a.out: main.lisp
 (defun main ()
     (format t "Hello, World!"))
 ```
+
+That is how to build an executable image with SBCL.
