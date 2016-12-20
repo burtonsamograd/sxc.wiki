@@ -29,7 +29,7 @@ A generalization of this would be for the make file to compile main.lisp:
 
 ```make
 a.out: main.lisp
-	sbcl --no-userinit --load main.lisp --eval "(sb-ext:save-lisp-and-die \"sxc\" :toplevel 'main:main :executable t)"
+	sbcl --no-userinit --load main.lisp --eval "(sb-ext:save-lisp-and-die \"a.out\" :toplevel 'main:main :executable t)"
 ```
 
 And then the contents of main.lisp would be:
